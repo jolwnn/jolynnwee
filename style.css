@@ -1,0 +1,37 @@
+:root {
+  color-scheme: dark;
+  --bg: #141414;
+  --text: #e1ddd3;
+  --muted: #aaa79e;
+  --link: #9bb9e5;
+  --visited: #b8a4d3;
+  --rule: #393939;
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); color: var(--text); }
+body { margin: 0; font: 18px/1.55 Georgia, 'Times New Roman', serif; }
+main { max-width: 700px; margin: clamp(55px, 13vh, 130px) auto 70px; padding: 0 26px; }
+h1 { font-size: clamp(36px, 7vw, 48px); line-height: 1.1; font-weight: normal; margin: 0 0 14px; letter-spacing: -1.3px; }
+h2 { font-size: 23px; font-weight: normal; margin: 32px 0 9px; }
+h3 { font-size: 19px; margin: 22px 0 5px; }
+p { margin: 0 0 12px; }
+a { color: var(--link); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+a:visited { color: var(--visited); }
+a:hover { color: var(--text); }
+a:focus-visible { outline: 1px dashed var(--link); outline-offset: 4px; }
+nav { margin: 22px 0; display: flex; gap: 8px 20px; flex-wrap: wrap; }
+nav a[aria-current=page] { color: var(--text); text-decoration: none; }
+hr { border: 0; border-top: 1px solid var(--rule); margin: 24px 0; }
+.muted, footer { color: var(--muted); }
+.meta, code, .tag { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .78em; }
+.meta { margin-top: 7px; }
+ul { padding-left: 23px; margin: 8px 0 18px; }
+li { margin: 5px 0; }
+.entries { list-style: none; padding: 0; margin: 0; }
+.entries li { margin: 0 0 16px; }
+.entries .muted { display: block; font-size: .94em; }
+footer { font-size: 14px; margin-top: 38px; }
+pre { overflow-x: auto; padding: 12px 15px; border-left: 1px solid var(--rule); background: #1b1b1b; }
+pre code { font-size: 13px; }
+::selection { color: var(--bg); background: var(--link); }
+@media (max-width: 480px) { body { font-size: 17px; } main { margin-top: 52px; padding: 0 22px; } }
