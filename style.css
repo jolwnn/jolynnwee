@@ -35,13 +35,27 @@ pre { overflow-x: auto; padding: 12px 15px; border-left: 1px solid var(--rule); 
 pre code { font-size: 13px; }
 ::selection { color: var(--bg); background: var(--link); }
 @media (max-width: 480px) { body { font-size: 17px; } main { margin-top: 52px; padding: 0 22px; } }
-.experience li { margin-bottom: 23px; }
-.experience .dates { font-size: .82em; }
-.contact-links { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 20px; }
+.section-label { margin-left: 12px; color: var(--muted); font-size: 13px; letter-spacing: 0; }
+.experience li { margin: 0; padding: 11px 0; border-bottom: 1px solid var(--rule); }
+.experience li:last-child { border-bottom: 0; }
+.experience-heading { display: flex; justify-content: space-between; align-items: baseline; gap: 4px 16px; font-size: 16px; }
+.experience .dates { flex-shrink: 0; color: var(--muted); font-size: 12px; font-variant-numeric: tabular-nums; }
+.experience-detail { margin: 2px 0 0; color: var(--muted); font-size: 13px; line-height: 1.5; }
+.contact { margin-top: 30px; padding-top: 17px; border-top: 1px solid var(--rule); font-size: 12px; line-height: 1.6; }
+.contact-links { list-style: none; padding: 0; margin: 0 0 6px; display: flex; flex-wrap: wrap; gap: 4px 18px; }
+.contact-links li { margin: 0; }
+.contact-links a { color: var(--muted); text-decoration: none; }
+.contact-links a:hover { color: var(--text); text-decoration: underline; }
+.contact p { margin: 0; }
+.contact-location { display: inline-block; margin-left: 12px; }
+@media (max-width: 480px) {
+  .experience-heading { flex-wrap: wrap; gap: 1px 12px; }
+  .experience .dates { font-size: 11px; }
+  .contact-location { margin-left: 0; display: block; }
+}
 .blog-topics { margin-top: 24px; }
 .blog-topic { padding: 18px 0; border-bottom: 1px solid var(--rule); }
 .blog-topic:first-child { border-top: 1px solid var(--rule); }
 .blog-topic h2 { margin: 0 0 5px; }
 .blog-topic p { margin: 0; }
 .resources li { margin-bottom: 22px; }
-.resources .meta { font-size: .7em; margin-top: 3px; }
