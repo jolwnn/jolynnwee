@@ -35,3 +35,13 @@ pre { overflow-x: auto; padding: 12px 15px; border-left: 1px solid var(--rule); 
 pre code { font-size: 13px; }
 ::selection { color: var(--bg); background: var(--link); }
 @media (max-width: 480px) { body { font-size: 17px; } main { margin-top: 52px; padding: 0 22px; } }
+.experience li { margin-bottom: 23px; }
+.experience .dates { font-size: .82em; }
+.contact-links { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 20px; }
+.blog-topics { margin-top: 24px; }
+.blog-topic { padding: 18px 0; border-bottom: 1px solid var(--rule); }
+.blog-topic:first-child { border-top: 1px solid var(--rule); }
+.blog-topic h2 { margin: 0 0 5px; }
+.blog-topic p { margin: 0; }
+.resources li { margin-bottom: 22px; }
+.resources .meta { font-size: .7em; margin-top: 3px; }
